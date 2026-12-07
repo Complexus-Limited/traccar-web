@@ -30,6 +30,7 @@ export default (t) => useMemo(() => ({
   altitude: {
     name: t('positionAltitude'),
     type: 'number',
+    dataType: 'altitude',
     property: true,
   },
   accuracy: {
@@ -252,10 +253,25 @@ export default (t) => useMemo(() => ({
   fuelUsed: {
     name: t('positionFuelUsed'),
     type: 'number',
+    dataType: 'volume',
   },
   fuelConsumption: {
     name: t('positionFuelConsumption'),
     type: 'number',
+  },
+  fuelLevel: {
+    name: t('positionFuelLevel'),
+    type: 'number',
+  },
+  energy: {
+    name: t('positionEnergy'),
+    type: 'number',
+    dataType: 'energy',
+  },
+  energyLevel: {
+    name: t('positionEnergyLevel'),
+    type: 'number',
+    dataType: 'percentage',
   },
   versionFw: {
     name: t('positionVersionFw'),
