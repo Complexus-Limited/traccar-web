@@ -197,7 +197,9 @@ const PositionsReportPage = () => {
             </TableHead>
             <TableBody>
               {!loading ? (
-                items.slice(0, 4000).map((item) => (
+                items
+                  .slice(page * rowsPerPage, page * rowsPerPage + rowsPerPage)
+                    .map((item) => (
                   <TableRow key={item.id}>
                     <TableCell className={classes.columnAction} padding="none">
                       {selectedItem === item ? (
